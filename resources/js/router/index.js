@@ -37,6 +37,12 @@ const routes = [
         meta: { auth: true },
     },
     {
+        path: '/a-propos',
+        name: 'about',
+        component: () => import('@/views/AboutView.vue'),
+        meta: { auth: true },
+    },
+    {
         path: '/support-technique/:id?',
         name: 'technical-support',
         component: () => import('@/views/support/TechnicalSupportView.vue'),

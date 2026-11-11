@@ -282,6 +282,7 @@
               </button>
             </li>
             <li class="nav-item d-lg-none"><router-link class="mobile-theme-toggle" :to="{ name: 'help.faq' }"><span class="mobile-theme-toggle-icon"><i class="fas fa-circle-question"></i></span><span>FAQ</span></router-link></li>
+            <li class="nav-item d-lg-none"><router-link class="mobile-theme-toggle" :to="{ name: 'about' }"><span class="mobile-theme-toggle-icon"><i class="fas fa-circle-info"></i></span><span>À propos</span></router-link></li>
             <li class="nav-item d-lg-none"><router-link class="mobile-theme-toggle" :to="{ name: 'technical-support', query: { new: '1' } }"><span class="mobile-theme-toggle-icon"><i class="fas fa-comments"></i></span><span>Chat – Nouvelle Technologie</span></router-link></li>
             <li class="nav-item d-lg-none"><router-link class="mobile-theme-toggle" :to="{ name: 'technical-support' }"><span class="mobile-theme-toggle-icon"><i class="fas fa-clipboard-list"></i></span><span>{{ auth.isAdminNT ? 'Support technique' : 'Mes demandes techniques' }}</span></router-link></li>
 
@@ -302,6 +303,7 @@
               <ul class="dropdown-menu dropdown-menu-end help-dropdown">
                 <li><button class="dropdown-item" type="button" @click="openUserGuide"><span class="dd-icon dd-icon-blue"><i class="fas fa-book-open"></i></span> Guide utilisateur</button></li>
                 <li><router-link class="dropdown-item" :to="{ name: 'help.faq' }"><span class="dd-icon dd-icon-slate"><i class="fas fa-circle-question"></i></span> FAQ</router-link></li>
+                <li><router-link class="dropdown-item" :to="{ name: 'about' }"><span class="dd-icon dd-icon-teal"><i class="fas fa-circle-info"></i></span> À propos</router-link></li>
                 <li><router-link class="dropdown-item" :to="{ name: 'technical-support', query: { new: '1' } }"><span class="dd-icon dd-icon-green"><i class="fas fa-comments"></i></span> Chat – Nouvelle Technologie</router-link></li>
                 <li><router-link class="dropdown-item" :to="{ name: 'technical-support' }"><span class="dd-icon dd-icon-teal"><i class="fas fa-clipboard-list"></i></span> {{ auth.isAdminNT ? 'Toutes les demandes' : 'Mes demandes techniques' }}</router-link></li>
                 <template v-if="auth.isAdminNT">
